@@ -2,7 +2,7 @@
 title: 在桌面Linux上使用UU加速器
 date: 2026-07-09 21:24:00 +0200
 categories: [经验分享, Linux桌面]
-tags: [uu, linux, openwrt, arch, aur]
+tags: [linux, linux-desktop, gaming, game-acceleration, uu-booster, openwrt, arch-linux, cachyos, aur, networking]
 ---
 
 ![CS2游戏截图](../assets/images/2026-07-09-openwrt-uu-booster-cs2screenshot.jpg)

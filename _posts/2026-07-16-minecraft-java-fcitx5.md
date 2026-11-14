@@ -2,7 +2,7 @@
 title: 在《我的世界：Java版》中启用Fcitx5
 date: 2026-07-16 18:16:00 +0200
 categories: [经验分享, Linux桌面]
-tags: [linux, minecraft, input-method, fcitx]
+tags: [linux, linux-desktop, gaming, minecraft, java, input-method, fcitx5, prism-launcher, niri]
 ---
 
 今天遇到了一个奇怪的问题：在[niri](https://github.com/niri-wm/niri)下运行《我的世界：Java版》，聊天框无法调用Fcitx5的中文拼音输入法，`Ctrl+Space`也不响应，幸好解决方法也比较简单。

@@ -2,7 +2,7 @@
 title: 在Valetudo上使用米家原厂语音包
 date: 2026-08-31 20:25:00 +0200
 categories: [经验分享, 智能家居]
-tags: [home-assistant, valedulo]
+tags: [smart-home, home-assistant, valetudo, robot-vacuum, roborock, xiaomi, voice-pack, firmware, mqtt]
 image:
   path: assets/images/2026-08-31-roborock-s5.jpg
 ---
