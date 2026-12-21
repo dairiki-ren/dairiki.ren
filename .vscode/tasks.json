@@ -21,6 +21,20 @@
       },
       "problemMatcher": [],
       "detail": "Build the Jekyll site for production."
+    },
+    {
+      "label": "New Post",
+      "type": "shell",
+      "command": "f=$(./tools/new-post.sh '${input:postSlug}') && echo \"$f\" && (command -v code >/dev/null && code -r \"$f\" || true)",
+      "problemMatcher": [],
+      "detail": "Create a new post in _posts/ with the current date and open it."
+    }
+  ],
+  "inputs": [
+    {
+      "id": "postSlug",
+      "type": "promptString",
+      "description": "File slug, e.g. my-first-post (the filename becomes YYYY-MM-DD-<slug>.md)"
     }
   ]
 }
