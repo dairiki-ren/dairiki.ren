@@ -16,4 +16,6 @@ order: 4
 
 ## 访客须知
 
-本站的评论系统采用开源项目[Giscus](https://github.com/giscus/giscus)。在本站评论需拥有GitHub账号并授权Giscus访问。
+本站由Cloudflare Pages托管并启用了Web Analytics，详情请见[Cloudflare的隐私协议](https://www.cloudflare.com/privacypolicy/)。本站的评论系统采用开源项目[Giscus](https://github.com/giscus/giscus)。在本站评论需拥有GitHub账号并授权Giscus访问。
+
+如有任何问题，欢迎随时与我取得联系～
