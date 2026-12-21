@@ -1,0 +1,31 @@
+{%- assign friends = site.data.friends -%}
+{%- if friends and friends.size > 0 -%}
+<div class="friends-grid">
+{%- for friend in friends -%}
+{%- if friend.avatar contains '://' -%}
+{%- assign avatar_src = friend.avatar -%}
+{%- else -%}
+{%- assign avatar_src = friend.avatar | relative_url -%}
+{%- endif -%}
+{%- if friend.url -%}
+<a class="friend-card" href="{{ friend.url }}" target="_blank" rel="noopener noreferrer">
+{%- else -%}
+<div class="friend-card">
+{%- endif -%}
+{%- if friend.avatar -%}
+<img class="friend-card-avatar" src="{{ avatar_src }}" alt="{{ friend.name | escape }}" loading="lazy">
+{%- endif -%}
+<div class="friend-card-info">
+<div class="friend-card-name">{{ friend.name | escape }}</div>
+{%- if friend.description -%}
+<div class="friend-card-desc">{{ friend.description | escape }}</div>
+{%- endif -%}
+</div>
+{%- if friend.url -%}
+</a>
+{%- else -%}
+</div>
+{%- endif -%}
+{%- endfor -%}
+</div>
+{%- endif -%}
