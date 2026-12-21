@@ -25,6 +25,7 @@ image:
 - 手机的IP地址为`192.168.0.2`
 - SoundTouch的IP地址为`192.168.1.2`
 - 路由器IP地址为`192.168.0.1`和`192.168.1.1`
+- 防火墙放行`主网段→IoT网段`的连接（IoT网段不需要主动连接主网段的权限，无需配置反方向规则，见[第四小节](#4-允许airplay端口连接主网段)）
 
 ## 解决步骤
 
@@ -120,12 +121,13 @@ chain=srcnat action=src-nat to-addresses=192.168.1.1 dst-address=192.168.1.2 out
 
 ### 4. 允许AirPlay端口连接主网段
 
+> 2026-12-11注：本小节的操作可能并非必须。经过简单测试后，发现貌似并不需要允许IoT网段到主网段的连接，也可以正常使用AirPlay。建议经过测试后再斟酌实现本小节的配置。
+{:.prompt-info}
+
 AirPlay协议的部分连接是由音响发起，连接到手机的。本人路由器配置了IoT网段默认无法连接主网段设备，所以需要为此调整防火墙规则。苹果的官方文档记录了所有AirPlay理论上会用到的端口，但是实测下来，基本上只需要允许从IoT网段到主网段目标端口为`3689/TCP`的连接，即可让AirPlay正常工作。为了加强隔离，也可以只对音响匹配这台规则。以下为本人MikroTik配置，供参考：
 
-```
 ;;; smartnet: allow airplay
-chain=forward action=accept protocol=tcp src-address=192.168.1.2 dst-address=192.168.0.0/24 in-interface=smartnet-bridge dst-port=3689 log=no log-prefix="" 
-```
+chain=forward action=accept protocol=tcp src-address=192.168.1.2 dst-address=192.168.0.0/24 in-interface=smartnet-bridge dst-port=3689 log=no log-prefix=""
 
 参考：
 
