@@ -1,5 +1,5 @@
 ---
-# the default layout is 'page'
+layout: about
 icon: fas fa-info-circle
 order: 4
 ---
@@ -10,4 +10,10 @@ order: 4
 
 左下角可以关注我的社交媒体账号，随缘更新。私信可能不经常查看，欢迎随时发邮件联系！拯救一下我冷清的收件箱😝
 
-*本站的评论系统采用开源项目[Giscus](https://github.com/giscus/giscus)。在本站评论需拥有GitHub账号并授权Giscus访问。*
+## 友情链接
+
+{% include friends.html %}
+
+## 访客须知
+
+本站的评论系统采用开源项目[Giscus](https://github.com/giscus/giscus)。在本站评论需拥有GitHub账号并授权Giscus访问。
