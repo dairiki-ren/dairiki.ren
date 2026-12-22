@@ -12,6 +12,8 @@ order: 4
 
 ## 友情链接
 
+看看朋友们都在忙什么👀
+
 {% include friends.html %}
 
 ## 访客须知
